@@ -1,0 +1,55 @@
+{
+  "_commentaire": "Configuration reproductible du profil testé pour Driver: San Francisco. Aucun contenu du jeu ni aucune clé de paquet n'est fourni.",
+  "jeu": {
+    "title_id": "NPEB00632",
+    "titre_menu_ps5": "DRIVER San Francisco",
+    "content_id": "EP0001-NPEB00632_00-DRIVERSFPS3PKG01"
+  },
+  "builder": {
+    "key_cache": "C:/Users/VOTRE_NOM/.driver-ps5-auto-builder/pkgkeys.json"
+  },
+  "ps3": {
+    "template_dump": "C:/PS3toPS5/tools/NPUB00000",
+    "scetool": "C:/PS3toPS5/tools/TrueAncestor/tool/scetool.exe",
+    "makeps3iso": "C:/PS3toPS5/tools/makeps3iso.exe",
+    "klics_db": "C:/PS3toPS5/tools/TrueAncestor/tool/klics.txt",
+    "resign": {
+      "key_revision": "0A",
+      "self_type": "APP",
+      "app_version": "0001000000000000",
+      "fw_version": "0003005500000000",
+      "auth_id": "1010000001000003",
+      "vendor_id": "01000002"
+    }
+  },
+  "ps5": {
+    "profils": { "PS5 base": {}, "PS5 Pro": {} },
+    "flags": {
+      "inplace": true,
+      "activate_pro": false,
+      "ppu_guard": false,
+      "ppu_coherent": false,
+      "rsx_profile": false,
+      "framegen": false,
+      "spu_isolate": false
+    },
+    "options": {
+      "display": "Dal param.json",
+      "spu_mode": "Background",
+      "ppsa": ""
+    },
+    "firmware": {
+      "pup_local": "C:/PS3toPS5/input/PS3UPDAT.PUP",
+      "md5_attendu": "a2b60b6ac1d2e49e230144345616927c",
+      "taille_attendue": 206197916
+    }
+  },
+  "fpkg": {
+    "compression": "équilibre",
+    "dossier_sortie": "C:/PS3toPS5/work"
+  },
+  "ps5upload": {
+    "mcp": "http://127.0.0.1:19113/mcp",
+    "installer": "C:/PS3toPS5/tools/ps5upload-desktop.exe"
+  }
+}

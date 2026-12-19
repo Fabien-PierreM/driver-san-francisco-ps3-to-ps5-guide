@@ -1,0 +1,39 @@
+# Données de jeu / clés / licences personnelles — à ne jamais publier
+keys/
+*.pkg
+*.rap
+*.iso
+*.fpkg
+*.pup
+PS3UPDAT.PUP
+*.elf
+*.self
+*.sprx
+*.edat
+*.rif
+*.rifkey
+*.rap.reference
+act.dat
+idps
+
+# Outils locaux et composants tiers
+/tools/
+/scetool.exe
+/makeps3iso.exe
+/NPUB00000/
+/studio/
+
+# Sorties et environnements de build
+/work/
+/AutoBuilder-Dump/
+/AutoBuilder-Test/
+/studio-venv/
+/studio-build-tools/
+/build-tools/
+/build/
+/dist/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/

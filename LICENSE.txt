@@ -1,0 +1,6 @@
+This repository's own source code is licensed under the MIT License in `LICENSE`.
+
+Third-party applications (including Recompiler Studio, scetool, makeps3iso, and
+PS5Upload) are not included in this repository. Their licenses and notices are
+provided by their respective authors and must be reviewed separately when those
+tools are downloaded or used.
