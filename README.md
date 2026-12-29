@@ -49,6 +49,8 @@ studio-venv/Scripts/python.exe src/main.py --pkg "C:/PS3toPS5/input/Driver.pkg" 
 
 Le script `scripts/build-fpkg.ps1` automatise la préparation du titre PS5, puis peut appeler un outil FPKG déjà installé localement. Il ne contient aucun SDK, aucune clé Sony et ne fabrique pas de signature sans l’outil autorisé fourni par l’utilisateur.
 
+L’archive de release contient également `templates/sce_sys/param.json`. Il s’agit d’un modèle public de métadonnées, pas d’un FPKG et pas d’un fichier extrait d’un jeu. Le `param.json` final doit être généré dans le dossier de travail par l’outil de préparation.
+
 Préparation uniquement :
 
 ```powershell

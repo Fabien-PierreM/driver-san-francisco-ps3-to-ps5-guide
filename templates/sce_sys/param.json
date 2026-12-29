@@ -1,0 +1,17 @@
+{
+  "titleId": "PPSA95987",
+  "contentId": "EP0001-PPSA95987_00-DRIVERSFPS3PKG01",
+  "applicationVersion": "01.00",
+  "version": "01.00",
+  "title": "DRIVER San Francisco",
+  "localizedParameters": {
+    "en-US": {
+      "title": "DRIVER San Francisco"
+    },
+    "fr-FR": {
+      "title": "DRIVER San Francisco"
+    }
+  },
+  "_template": true,
+  "_notice": "Template public uniquement. Le script de préparation doit générer le param.json final avec les valeurs de l'utilisateur. Ce fichier ne constitue pas un FPKG."
+}
