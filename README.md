@@ -45,6 +45,32 @@ studio-venv/Scripts/python.exe src/main.py --pkg "C:/PS3toPS5/input/Driver.pkg" 
 - Entrées natives restaurées depuis l'EXE officiel vérifié (SHA-256) : runtime.elf, libc.prx, studio-eboot.exe, spu-llvm-emitter.elf.
 - Toute la procédure et les résultats de validation sont documentés dans le tutoriel. Ne pas présenter la préparation ou l'installation à 100 % comme une preuve de compatibilité complète : le lancement jusqu'au menu principal n'a pas été confirmé.
 
+## Automatisation FPKG
+
+Le script `scripts/build-fpkg.ps1` automatise la préparation du titre PS5, puis peut appeler un outil FPKG déjà installé localement. Il ne contient aucun SDK, aucune clé Sony et ne fabrique pas de signature sans l’outil autorisé fourni par l’utilisateur.
+
+Préparation uniquement :
+
+```powershell
+.\scripts\build-fpkg.ps1 `
+  -Pkg C:\PS3toPS5\input\Driver.pkg `
+  -Rap C:\PS3toPS5\input\Driver.rap `
+  -Firmware C:\PS3toPS5\input\PS3UPDAT.PUP
+```
+
+Avec un outil FPKG local, fournir ses arguments sous forme d’éléments séparés. Les variables `{TITLE}` et `{OUTPUT}` sont remplacées automatiquement :
+
+```powershell
+.\scripts\build-fpkg.ps1 `
+  -Pkg C:\PS3toPS5\input\Driver.pkg `
+  -Rap C:\PS3toPS5\input\Driver.rap `
+  -Firmware C:\PS3toPS5\input\PS3UPDAT.PUP `
+  -FpkgTool C:\chemin\vers\outil-fpkg.exe `
+  -FpkgArguments @('--input','{TITLE}','--output','{OUTPUT}')
+```
+
+Ajouter `-Send` pour transmettre le FPKG déjà créé à PS5Upload. La syntaxe exacte de `-FpkgArguments` dépend de l’outil FPKG installé ; elle n’est volontairement pas inventée par le dépôt.
+
 ## Compilation (EXE autonome)
 
 ```powershell
